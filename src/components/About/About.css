@@ -13,6 +13,12 @@ width:350px;
 border-radius:30px;
 box-shadow:0 0 30px rgba(139,92,246,.3);
 }
+.about-image:hover{
+  transform:
+    translateY(-10px)
+    rotate(-2deg)
+    scale(1.03);
+}
 
 .about-right{
 flex:1;

@@ -1,15 +1,17 @@
+import profile from "../../assets/images/profile.png";
 import "./About.css";
 
 const About = () => {
   return (
     <section className="about" id="about">
 
-      <div className="about-left">
-        <img
-          src="/src/assets/images/profile.png"
-          alt="Prabhat Kumar"
-        />
-      </div>
+          <div className="about-left">
+      <img
+        src={profile}
+        alt="Prabhat Kumar"
+        className="about-image"
+      />
+    </div>
 
       <div className="about-right">
         <h2 className="section-title">About Me</h2>

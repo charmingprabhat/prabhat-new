@@ -29,24 +29,24 @@ const About = () => {
           and modern frontend development.
         </p>
 
-        <div className="about-highlights">
+     <div className="about-highlights">
 
-          <div>
-            <h3>5.1+</h3>
-            <span>Years Experience</span>
-          </div>
+  <div className="about-card">
+    <h3>5.1+</h3>
+    <span>Years Experience</span>
+  </div>
 
-          <div>
-            <h3>35+</h3>
-            <span>REST APIs</span>
-          </div>
+  <div className="about-card">
+    <h3>35+</h3>
+    <span>REST APIs</span>
+  </div>
 
-          <div>
-            <h3>6+</h3>
-            <span>Microservices</span>
-          </div>
+  <div className="about-card">
+    <h3>6+</h3>
+    <span>Microservices</span>
+  </div>
 
-        </div>
+</div>
 
       </div>
 
